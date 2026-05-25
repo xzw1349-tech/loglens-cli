@@ -1,0 +1,21 @@
+{
+  "name": "loglens-cli",
+  "version": "0.1.0",
+  "description": "A small CLI for turning messy local logs into readable incident notes.",
+  "type": "module",
+  "license": "MIT",
+  "author": "XU ZHIWEN <xzw1349@gmail.com>",
+  "bin": {
+    "loglens": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.15"
+  }
+}
